@@ -1,2 +1,2 @@
 # battlejigsaw-releases
-직소 한 판 Android 앱 배포용 저장소
+배틀직소 Android·Mac 앱 배포용 저장소
